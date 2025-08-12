@@ -1,0 +1,41 @@
+/* Placeholder para imagens - arquivo de referência */
+
+/* Este arquivo contém URLs de imagens placeholder que podem ser utilizadas durante o desenvolvimento */
+
+/* Imagens do Hero/Banner */
+hero-bg.jpg - Imagem de fundo com calhas ou telhados
+banner-1.jpg - Fachada da empresa ou instalação de calhas
+banner-2.jpg - Equipe trabalhando em instalação
+banner-3.jpg - Produtos em destaque
+
+/* Produtos */
+calha-galvanizada.jpg - Calha galvanizada em close
+rufo-galvanizado.jpg - Rufo instalado ou produto
+pingadeira-aluminio.jpg - Pingadeira em janela/porta
+placeholder-product.jpg - Imagem genérica de produto
+
+/* Empresa */
+store-front.jpg - Fachada da loja/escritório
+why-choose.jpg - Imagem da equipe ou instalação profissional
+
+/* Clientes */
+cliente-1.jpg - Avatar feminino profissional
+cliente-2.jpg - Avatar masculino profissional  
+cliente-3.jpg - Avatar feminino profissional
+avatar-placeholder.jpg - Avatar genérico
+
+/* SEO/Social */
+og-image.jpg - Imagem para compartilhamento social (1200x630px)
+favicon.ico - Ícone do site
+apple-touch-icon.png - Ícone para dispositivos Apple
+
+/* Sugestões de URLs para desenvolvimento: */
+/* Unsplash.com - para imagens profissionais gratuitas */
+/* Pexels.com - para fotos de construção e instalação */
+/* Freepik.com - para ícones e ilustrações */
+
+/* Exemplo de URLs que podem ser usadas: */
+/*
+https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80
+https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80
+*/
